@@ -5,7 +5,7 @@ description = "Minimal agent with background objectives and recurring tasks"
 requires-python = ">=3.12"
 dependencies = [
     # Core LLM support - LiteLLM for multi-provider (OpenAI, Anthropic, etc.)
-    "litellm>=1.40.0",
+    "litellm>=1.83.10",
     "anthropic>=0.76.0",
     "openai>=1.0.0",
     "e2b-code-interpreter>=1.0.0",

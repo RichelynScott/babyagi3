@@ -32,7 +32,7 @@ dependencies = [
 voice = ["sounddevice", "numpy", "openai-whisper", "pyttsx3", "scipy"]
 
 [dependency-groups]
-dev = ["pytest>=7.0", "pytest-asyncio>=0.23"]
+dev = ["pytest>=9.0.3", "pytest-asyncio>=0.23"]
 
 [project.scripts]
 agent = "agent:main"
